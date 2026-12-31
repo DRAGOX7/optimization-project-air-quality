@@ -1,0 +1,41 @@
+{
+  "best_params": {
+    "n_estimators": 50,
+    "max_depth": 50,
+    "min_samples_split": 5,
+    "min_samples_leaf": 4,
+    "max_features": 0.58
+  },
+  "best_val_macro_f1": 0.8554,
+  "pso_settings": {
+    "particles": 12,
+    "iterations": 15,
+    "w": 0.7,
+    "c1": 1.5,
+    "c2": 1.5,
+    "search_space": {
+      "n_estimators": [
+        50.0,
+        400.0
+      ],
+      "max_depth": [
+        5.0,
+        50.0
+      ],
+      "min_samples_split": [
+        2.0,
+        20.0
+      ],
+      "min_samples_leaf": [
+        1.0,
+        10.0
+      ],
+      "max_features": [
+        0.1,
+        1.0
+      ]
+    }
+  },
+  "unknown_threshold": 0.5421,
+  "isolation_forest_threshold": -0.5523
+}

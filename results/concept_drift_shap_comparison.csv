@@ -1,0 +1,5 @@
+flip_%,accuracy_vs_flipped,macroF1_vs_flipped,accuracy_vs_true,macroF1_vs_true,total_|SHAP|,spearman_vs_0%,top_feature,same_top_feature_%,mean_cosine_vs_0%,same_prediction_%
+0,0.863,0.857,0.863,0.857,0.646,1.0,PM25_lag1,100.0,1.0,100.0
+15,0.751,0.736,0.865,0.859,0.539,0.983,PM25_lag1,98.8,0.979,97.8
+30,0.622,0.607,0.866,0.86,0.423,0.967,PM25_lag1,96.9,0.95,95.6
+45,0.485,0.469,0.834,0.825,0.308,0.817,PM25_lag1,93.9,0.891,92.2

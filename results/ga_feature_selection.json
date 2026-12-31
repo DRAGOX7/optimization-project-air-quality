@@ -1,0 +1,45 @@
+{
+  "selected_features": [
+    "hour",
+    "SO2",
+    "NO2",
+    "CO",
+    "DEWP",
+    "RH",
+    "CO_mean24h",
+    "O3_mean24h",
+    "PM25_lag1"
+  ],
+  "dropped_features": [
+    "station",
+    "wd",
+    "month",
+    "O3",
+    "TEMP",
+    "PRES",
+    "RAIN",
+    "WSPM",
+    "day_of_week",
+    "SO2_mean24h",
+    "NO2_mean24h",
+    "PRES_change3h",
+    "WSPM_mean6h",
+    "RAIN_sum24h",
+    "PM25_lag2",
+    "PM25_lag3",
+    "PM25_prev24h"
+  ],
+  "best_cv_macro_f1": 0.8504,
+  "best_fitness": 0.8435,
+  "settings": {
+    "population": 20,
+    "generations": 30,
+    "crossover_rate": 0.8,
+    "mutation_rate": 0.05,
+    "elites": 2,
+    "tournament_k": 3,
+    "lambda": 0.02,
+    "classifier": "RandomForest(n_estimators=50)",
+    "seed": 42
+  }
+}

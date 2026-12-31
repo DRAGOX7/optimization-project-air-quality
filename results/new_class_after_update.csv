@@ -1,0 +1,5 @@
+model,accuracy,macro_F1,macro_precision,macro_recall,polluted_recall,new_class_recall
+Optimized (before),0.7744,0.6273,0.599,0.6736,0.829,0.0
+Optimized + 500 Severe,0.8449,0.8382,0.8439,0.8334,0.8029,0.855
+XAI optimized (before),0.6838,0.5464,0.5201,0.5809,0.6971,0.0
+XAI optimized + 500 Severe,0.7286,0.7001,0.7166,0.6892,0.6202,0.695

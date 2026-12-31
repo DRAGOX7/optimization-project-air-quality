@@ -1,0 +1,8 @@
+option,train_macroF1,val_accuracy,val_macroF1,val_heavy_recall,val_polluted_recall,test_accuracy,test_macroF1,test_heavy_recall,test_polluted_recall,S1 P(X)_accuracy,S1 P(X)_macroF1,S1 P(X)_heavy_recall,S1 P(X)_polluted_recall,S2 P(Y)_accuracy,S2 P(Y)_macroF1,S2 P(Y)_heavy_recall,S2 P(Y)_polluted_recall
+Current (PSO RF),0.936,0.865,0.855,0.838,0.846,0.86,0.856,0.853,0.849,0.852,0.846,0.832,0.829,0.864,0.854,0.845,0.84
+Fewer Excellent (undersample),0.931,0.859,0.85,0.833,0.842,0.862,0.859,0.861,0.853,0.851,0.846,0.833,0.83,0.864,0.855,0.846,0.843
+class_weight=balanced,0.931,0.859,0.851,0.893,0.853,0.857,0.853,0.894,0.846,0.851,0.847,0.89,0.841,0.862,0.852,0.898,0.847
+class_weight=balanced_subsample,0.933,0.861,0.852,0.863,0.846,0.862,0.858,0.878,0.85,0.854,0.849,0.87,0.838,0.865,0.855,0.885,0.852
+Oversample smaller classes,0.951,0.855,0.846,0.868,0.841,0.857,0.853,0.887,0.848,0.848,0.844,0.881,0.839,0.859,0.85,0.886,0.845
+"Simpler trees (leaf=3, depth=20)",0.953,0.86,0.851,0.835,0.842,0.862,0.858,0.86,0.849,0.851,0.845,0.834,0.83,0.866,0.855,0.851,0.844
+Class weights + leaf=3,0.954,0.859,0.849,0.856,0.842,0.859,0.855,0.873,0.849,0.853,0.848,0.862,0.837,0.867,0.857,0.876,0.848

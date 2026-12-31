@@ -1,0 +1,117 @@
+scenario,model,class,precision,recall
+Historical test,Original,Excellent,0.9317,0.9087
+Historical test,Original,Good,0.784,0.8114
+Historical test,Original,Heavy,0.9047,0.852
+Historical test,Original,Light,0.806,0.8348
+Historical test,Optimized,Excellent,0.929,0.9097
+Historical test,Optimized,Good,0.7904,0.8074
+Historical test,Optimized,Heavy,0.9104,0.8531
+Historical test,Optimized,Light,0.8068,0.845
+Historical test,XAI retrained,Excellent,0.879,0.8836
+Historical test,XAI retrained,Good,0.6595,0.6391
+Historical test,XAI retrained,Heavy,0.9552,0.7203
+Historical test,XAI retrained,Light,0.6111,0.7205
+Historical test,XAI optimized,Excellent,0.878,0.8754
+Historical test,XAI optimized,Good,0.6509,0.6377
+Historical test,XAI optimized,Heavy,0.9522,0.7203
+Historical test,XAI optimized,Light,0.6028,0.7103
+S1 P(X) shift,Original,Excellent,0.9107,0.9314
+S1 P(X) shift,Original,Good,0.7613,0.7794
+S1 P(X) shift,Original,Heavy,0.888,0.8255
+S1 P(X) shift,Original,Light,0.8438,0.8297
+S1 P(X) shift,Optimized,Excellent,0.9132,0.9254
+S1 P(X) shift,Optimized,Good,0.7495,0.7848
+S1 P(X) shift,Optimized,Heavy,0.8933,0.8318
+S1 P(X) shift,Optimized,Light,0.8479,0.8261
+S1 P(X) shift,XAI retrained,Excellent,0.8698,0.8921
+S1 P(X) shift,XAI retrained,Good,0.6064,0.5991
+S1 P(X) shift,XAI retrained,Heavy,0.9325,0.6706
+S1 P(X) shift,XAI retrained,Light,0.6586,0.7285
+S1 P(X) shift,XAI optimized,Excellent,0.8722,0.8955
+S1 P(X) shift,XAI optimized,Good,0.624,0.6149
+S1 P(X) shift,XAI optimized,Heavy,0.936,0.6635
+S1 P(X) shift,XAI optimized,Light,0.6574,0.7307
+S2 P(Y) shift,Original,Excellent,0.9297,0.9337
+S2 P(Y) shift,Original,Good,0.7841,0.7897
+S2 P(Y) shift,Original,Heavy,0.8994,0.8427
+S2 P(Y) shift,Original,Light,0.8315,0.8406
+S2 P(Y) shift,Optimized,Excellent,0.9299,0.9275
+S2 P(Y) shift,Optimized,Good,0.7734,0.7921
+S2 P(Y) shift,Optimized,Heavy,0.8967,0.8447
+S2 P(Y) shift,Optimized,Light,0.8328,0.8349
+S2 P(Y) shift,XAI retrained,Excellent,0.8993,0.8951
+S2 P(Y) shift,XAI retrained,Good,0.6622,0.6157
+S2 P(Y) shift,XAI retrained,Heavy,0.921,0.6998
+S2 P(Y) shift,XAI retrained,Light,0.633,0.7513
+S2 P(Y) shift,XAI optimized,Excellent,0.9014,0.8963
+S2 P(Y) shift,XAI optimized,Good,0.6727,0.6192
+S2 P(Y) shift,XAI optimized,Heavy,0.9233,0.6853
+S2 P(Y) shift,XAI optimized,Light,0.6259,0.7548
+S3 drift 15%,Original,Excellent,0.7804,0.8438
+S3 drift 15%,Original,Good,0.6755,0.67
+S3 drift 15%,Original,Heavy,0.7399,0.6021
+S3 drift 15%,Original,Light,0.7275,0.7334
+S3 drift 15%,Optimized,Excellent,0.7831,0.839
+S3 drift 15%,Optimized,Good,0.6676,0.6773
+S3 drift 15%,Optimized,Heavy,0.7454,0.6075
+S3 drift 15%,Optimized,Light,0.7287,0.7279
+S3 drift 15%,XAI retrained,Excellent,0.7488,0.8119
+S3 drift 15%,XAI retrained,Good,0.5466,0.5232
+S3 drift 15%,XAI retrained,Heavy,0.7671,0.4829
+S3 drift 15%,XAI retrained,Light,0.5771,0.6545
+S3 drift 15%,XAI optimized,Excellent,0.751,0.8152
+S3 drift 15%,XAI optimized,Good,0.561,0.5357
+S3 drift 15%,XAI optimized,Heavy,0.7693,0.4774
+S3 drift 15%,XAI optimized,Light,0.5731,0.653
+S3 drift 30%,Original,Excellent,0.6426,0.7475
+S3 drift 30%,Original,Good,0.5608,0.5567
+S3 drift 30%,Original,Heavy,0.6254,0.4212
+S3 drift 30%,Original,Light,0.6098,0.6303
+S3 drift 30%,Optimized,Excellent,0.6449,0.7433
+S3 drift 30%,Optimized,Good,0.5539,0.5624
+S3 drift 30%,Optimized,Heavy,0.6328,0.4269
+S3 drift 30%,Optimized,Light,0.615,0.63
+S3 drift 30%,XAI retrained,Excellent,0.6162,0.7187
+S3 drift 30%,XAI retrained,Good,0.4817,0.4614
+S3 drift 30%,XAI retrained,Heavy,0.6529,0.3401
+S3 drift 30%,XAI retrained,Light,0.4953,0.576
+S3 drift 30%,XAI optimized,Excellent,0.6169,0.7203
+S3 drift 30%,XAI optimized,Good,0.4863,0.4647
+S3 drift 30%,XAI optimized,Heavy,0.6534,0.3356
+S3 drift 30%,XAI optimized,Light,0.4933,0.5764
+S3 drift 45%,Original,Excellent,0.5205,0.6395
+S3 drift 45%,Original,Good,0.4612,0.4653
+S3 drift 45%,Original,Heavy,0.5109,0.2992
+S3 drift 45%,Original,Light,0.4884,0.5165
+S3 drift 45%,Optimized,Excellent,0.5188,0.6317
+S3 drift 45%,Optimized,Good,0.4501,0.4645
+S3 drift 45%,Optimized,Heavy,0.5025,0.2947
+S3 drift 45%,Optimized,Light,0.4881,0.5115
+S3 drift 45%,XAI retrained,Excellent,0.5029,0.6197
+S3 drift 45%,XAI retrained,Good,0.3881,0.3779
+S3 drift 45%,XAI retrained,Heavy,0.5332,0.2415
+S3 drift 45%,XAI retrained,Light,0.411,0.4889
+S3 drift 45%,XAI optimized,Excellent,0.5037,0.6214
+S3 drift 45%,XAI optimized,Good,0.4026,0.3911
+S3 drift 45%,XAI optimized,Heavy,0.5364,0.2395
+S3 drift 45%,XAI optimized,Light,0.4083,0.4881
+S4 emerging class,Original,Excellent,0.9102,0.9314
+S4 emerging class,Original,Good,0.7588,0.7794
+S4 emerging class,Original,Heavy,0.4925,0.8255
+S4 emerging class,Original,Light,0.833,0.8297
+S4 emerging class,Original,Severe,0.0,0.0
+S4 emerging class,Optimized,Excellent,0.9132,0.9254
+S4 emerging class,Optimized,Good,0.7474,0.7848
+S4 emerging class,Optimized,Heavy,0.4887,0.8318
+S4 emerging class,Optimized,Light,0.8454,0.8261
+S4 emerging class,Optimized,Severe,0.0,0.0
+S4 emerging class,XAI retrained,Excellent,0.8646,0.8921
+S4 emerging class,XAI retrained,Good,0.6041,0.5991
+S4 emerging class,XAI retrained,Heavy,0.467,0.6706
+S4 emerging class,XAI retrained,Light,0.6476,0.7285
+S4 emerging class,XAI retrained,Severe,0.0,0.0
+S4 emerging class,XAI optimized,Excellent,0.8698,0.8955
+S4 emerging class,XAI optimized,Good,0.6222,0.6149
+S4 emerging class,XAI optimized,Heavy,0.4631,0.6635
+S4 emerging class,XAI optimized,Light,0.6454,0.7307
+S4 emerging class,XAI optimized,Severe,0.0,0.0

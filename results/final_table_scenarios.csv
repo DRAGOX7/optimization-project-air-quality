@@ -1,0 +1,25 @@
+scenario,model,accuracy,macro_F1,polluted/emerging recall
+S1 P(X) shift,Original,0.8528,0.8459,0.8276
+S1 P(X) shift,Optimized,0.8518,0.8461,0.829
+S1 P(X) shift,XAI retrained,0.7475,0.7389,0.6996
+S1 P(X) shift,XAI optimized,0.7522,0.7429,0.6971
+S2 P(Y) shift,Original,0.8673,0.8562,0.8416
+S2 P(Y) shift,Optimized,0.8642,0.8538,0.8398
+S2 P(Y) shift,XAI retrained,0.7729,0.7544,0.7255
+S2 P(Y) shift,XAI optimized,0.7737,0.7537,0.72
+S3 drift 15%,Original,0.7352,0.7195,0.6677
+S3 drift 15%,Optimized,0.7347,0.7201,0.6677
+S3 drift 15%,XAI retrained,0.6492,0.6299,0.5687
+S3 drift 15%,XAI optimized,0.6522,0.6324,0.5652
+S3 drift 30%,Original,0.6114,0.5933,0.5258
+S3 drift 30%,Optimized,0.6124,0.5952,0.5284
+S3 drift 30%,XAI retrained,0.5501,0.5287,0.4581
+S3 drift 30%,XAI optimized,0.5507,0.5287,0.456
+S3 drift 45%,Original,0.4959,0.4791,0.4078
+S3 drift 45%,Optimized,0.4912,0.4745,0.4031
+S3 drift 45%,XAI retrained,0.4499,0.4293,0.3652
+S3 drift 45%,XAI optimized,0.453,0.4323,0.3638
+S4 emerging class,Original,0.7753,0.6276,0.0
+S4 emerging class,Optimized,0.7744,0.6273,0.0
+S4 emerging class,XAI retrained,0.6795,0.5432,0.0
+S4 emerging class,XAI optimized,0.6838,0.5464,0.0

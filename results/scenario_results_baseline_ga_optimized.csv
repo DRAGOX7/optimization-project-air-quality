@@ -1,0 +1,29 @@
+scenario,model,accuracy,macro_F1,macro_precision,macro_recall
+Historical test,Last-hour rule,0.8474,0.8435,0.8454,0.8419
+Historical test,Baseline,0.8578,0.8538,0.8566,0.8517
+Historical test,GA features,0.8613,0.8577,0.8607,0.8555
+Historical test,Optimized,0.8597,0.8561,0.8592,0.8538
+S1 P(X) shift,Last-hour rule,0.8431,0.8363,0.8386,0.8345
+S1 P(X) shift,Baseline,0.8528,0.8459,0.851,0.8415
+S1 P(X) shift,GA features,0.853,0.847,0.8524,0.8425
+S1 P(X) shift,Optimized,0.8518,0.8461,0.851,0.842
+S2 P(Y) shift,Last-hour rule,0.8563,0.8457,0.8457,0.8457
+S2 P(Y) shift,Baseline,0.8673,0.8562,0.8612,0.8517
+S2 P(Y) shift,GA features,0.8665,0.8569,0.8615,0.8527
+S2 P(Y) shift,Optimized,0.8642,0.8538,0.8582,0.8498
+S3 drift 15%,Last-hour rule,0.7289,0.714,0.7226,0.7081
+S3 drift 15%,Baseline,0.7352,0.7195,0.7308,0.7123
+S3 drift 15%,GA features,0.7351,0.7199,0.7314,0.7126
+S3 drift 15%,Optimized,0.7347,0.7201,0.7312,0.7129
+S3 drift 30%,Last-hour rule,0.6058,0.5887,0.6026,0.5846
+S3 drift 30%,Baseline,0.6114,0.5933,0.6097,0.5889
+S3 drift 30%,GA features,0.6117,0.5941,0.6109,0.5895
+S3 drift 30%,Optimized,0.6124,0.5952,0.6116,0.5906
+S3 drift 45%,Last-hour rule,0.4857,0.4697,0.4833,0.4706
+S3 drift 45%,Baseline,0.4959,0.4791,0.4952,0.4801
+S3 drift 45%,GA features,0.493,0.4759,0.4916,0.4771
+S3 drift 45%,Optimized,0.4912,0.4745,0.4899,0.4756
+S4 emerging class,Last-hour rule,0.7665,0.6208,0.5934,0.6676
+S4 emerging class,Baseline,0.7753,0.6276,0.5989,0.6732
+S4 emerging class,GA features,0.7755,0.6279,0.5998,0.674
+S4 emerging class,Optimized,0.7744,0.6273,0.599,0.6736

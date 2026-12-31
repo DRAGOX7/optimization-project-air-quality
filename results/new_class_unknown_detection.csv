@@ -1,0 +1,7 @@
+model,detector,Severe flagged as Unknown %,known wrongly flagged %
+Optimized,confidence,1.2,5.7
+Optimized,Isolation Forest,85.3,4.12
+XAI retrained,confidence,3.6,4.51
+XAI retrained,Isolation Forest,0.6,4.63
+XAI optimized,confidence,3.4,5.3
+XAI optimized,Isolation Forest,0.6,4.63

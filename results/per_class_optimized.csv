@@ -1,0 +1,30 @@
+scenario,class,precision,recall,f1,support
+Historical test,Excellent,0.929,0.9097,0.9192,2071.0
+Historical test,Good,0.7904,0.8074,0.7988,1485.0
+Historical test,Heavy,0.9104,0.8531,0.8809,858.0
+Historical test,Light,0.8068,0.845,0.8255,1374.0
+S1 P(X) shift,Excellent,0.9132,0.9254,0.9193,3513.0
+S1 P(X) shift,Good,0.7495,0.7848,0.7667,2402.0
+S1 P(X) shift,Heavy,0.8933,0.8318,0.8614,1278.0
+S1 P(X) shift,Light,0.8479,0.8261,0.8369,2807.0
+S2 P(Y) shift,Excellent,0.9299,0.9275,0.9287,4222.0
+S2 P(Y) shift,Good,0.7734,0.7921,0.7826,2516.0
+S2 P(Y) shift,Heavy,0.8967,0.8447,0.8699,966.0
+S2 P(Y) shift,Light,0.8328,0.8349,0.8338,2296.0
+S3 drift 15%,Excellent,0.7831,0.839,0.8101,3323.0
+S3 drift 15%,Good,0.6676,0.6773,0.6724,2479.0
+S3 drift 15%,Heavy,0.7454,0.6075,0.6694,1460.0
+S3 drift 15%,Light,0.7287,0.7279,0.7283,2738.0
+S3 drift 30%,Excellent,0.6449,0.7433,0.6906,3089.0
+S3 drift 30%,Good,0.5539,0.5624,0.5581,2477.0
+S3 drift 30%,Heavy,0.6328,0.4269,0.5098,1764.0
+S3 drift 30%,Light,0.615,0.63,0.6224,2670.0
+S3 drift 45%,Excellent,0.5188,0.6317,0.5697,2924.0
+S3 drift 45%,Good,0.4501,0.4645,0.4572,2437.0
+S3 drift 45%,Heavy,0.5025,0.2947,0.3715,2029.0
+S3 drift 45%,Light,0.4881,0.5115,0.4995,2610.0
+S4 emerging class,Excellent,0.9132,0.9254,0.9193,3513.0
+S4 emerging class,Good,0.7474,0.7848,0.7656,2402.0
+S4 emerging class,Heavy,0.4887,0.8318,0.6157,1278.0
+S4 emerging class,Light,0.8454,0.8261,0.8357,2807.0
+S4 emerging class,Severe,0.0,0.0,0.0,1000.0

@@ -1,0 +1,5 @@
+,Current (PSO RF),class_weight=balanced,test records
+Excellent,0.91,0.894,2071
+Good,0.807,0.837,1485
+Light,0.845,0.798,1374
+Heavy,0.853,0.894,858

@@ -1,0 +1,11 @@
+# Trained Random Forest models (one is over GitHub's 100 MB limit) - re-created by running the notebooks
+models/rf_*.joblib
+
+# Submission zip, separate member guides and build tools
+submission/
+report/member_guides/
+_build/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
